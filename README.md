@@ -8,8 +8,8 @@ Use these accounts to explore the role-based prototype:
 
 | Role | Email | Password |
 |---|---|---|
-| Student | `kiran@example.edu` | `Student@123` |
-| Faculty | `faculty@example.edu` | `Faculty@123` |
+| Student | `kiran@gmail.edu` | `Student@123` |
+| Faculty | `faculty@gmail.edu` | `Faculty@123` |
 | Admin | `admin@college.edu` | `Admin@123` |
 
 A second student account is also available: `aarav@example.edu` / `Student@123`.
